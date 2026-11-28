@@ -177,9 +177,9 @@ Each CSV is loaded into a managed Delta table in `olist_catalog.bronze` using Au
 - [x] Storage, Unity Catalog, external locations, RBAC
 - [x] ADF ingestion from the Kaggle API via Key Vault
 - [x] Bronze layer — 9 tables via Auto Loader, validated
-- [ ] Silver layer — typing, nulls, deduplication, joins
+- [x] Silver layer — typing, nulls, deduplication, joins
 - [ ] Gold layer — business aggregates
-- [ ] Power BI dashboard
+- [ ] Tableau/Power BI dashboard
 - [ ] ADF Git integration, so pipeline definitions are version controlled alongside notebooks
 - [ ] Scheduled job runs
 
